@@ -4,8 +4,8 @@ const jwt = require('jsonwebtoken');
 // Get token from model, create cookie and send response
 const sendTokenResponse = (user, statusCode, res) => {
   // Create token
-  const token = jwt.sign({ id: user.id }, process.env.JWT_SECRET, {
-    expiresIn: process.env.JWT_EXPIRE,
+  const token = jwt.sign({ id: user.id }, process.env.JWT_SECRET || 'ac7cbbe64dec88ceaeda42e3226904f33413fa369faea60876a06d51acd76ad13298a3062b83dde2a6c54ddd7499c23178fa7de120dc024a3c8e991e1bcda6e3', {
+    expiresIn: process.env.JWT_EXPIRE || '30d',
   });
 
   const options = {
