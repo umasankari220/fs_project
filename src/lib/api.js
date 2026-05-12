@@ -1,4 +1,4 @@
-const DEFAULT_API_BASE_URL = 'http://localhost:5000';
+const DEFAULT_API_BASE_URL = 'https://fs-project-pjw1.onrender.com';
 
 function normalizeBaseUrl(url) {
   const u = (url || '').trim();
